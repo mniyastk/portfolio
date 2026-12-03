@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="p3CanvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c0d18" />
+      <stop offset="50%" stop-color="#181329" />
+      <stop offset="100%" stop-color="#4c1d95" />
+    </linearGradient>
+    <linearGradient id="p3PinkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <linearGradient id="p3CardDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1c31" />
+      <stop offset="100%" stop-color="#121124" />
+    </linearGradient>
+    <filter id="p3Shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- Background Base Canvas -->
+  <rect width="640" height="400" fill="url(#p3CanvasBg)"/>
+
+  <!-- Subtle ambient decorative glow rings -->
+  <circle cx="580" cy="80" r="120" fill="none" stroke="#a855f7" stroke-opacity="0.1" stroke-width="2"/>
+  <circle cx="80" cy="340" r="90" fill="none" stroke="#ec4899" stroke-opacity="0.1" stroke-width="2"/>
+
+  <!-- Floating Main App Window Mockup -->
+  <g filter="url(#p3Shadow)">
+    <rect x="35" y="25" width="570" height="350" rx="14" fill="#0d0e1a" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    
+    <!-- Window Titlebar -->
+    <rect x="35" y="25" width="570" height="42" rx="14" fill="#15172b"/>
+    <rect x="35" y="55" width="570" height="12" fill="#15172b"/>
+    <!-- Controls -->
+    <circle cx="62" cy="46" r="6" fill="#ef4444"/>
+    <circle cx="82" cy="46" r="6" fill="#f59e0b"/>
+    <circle cx="102" cy="46" r="6" fill="#10b981"/>
+
+    <!-- URL Bar -->
+    <rect x="145" y="34" width="280" height="24" rx="6" fill="#090a12" stroke="rgba(255,255,255,0.08)"/>
+    <text x="165" y="50" fill="#64748b" font-family="'Fira Code', monospace" font-size="11">novastore.dev/products</text>
+
+    <!-- Top store bar in app -->
+    <rect x="35" y="67" width="570" height="48" fill="#131424" stroke-bottom="rgba(255,255,255,0.06)"/>
+    <text x="55" y="97" fill="#ec4899" font-family="sans-serif" font-weight="900" font-size="17">NOVA<tspan fill="#f8fafc">STORE</tspan></text>
+    
+    <text x="180" y="96" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="bold">Shop All</text>
+    <text x="245" y="96" fill="#94a3b8" font-family="sans-serif" font-size="11">Audio</text>
+    <text x="295" y="96" fill="#94a3b8" font-family="sans-serif" font-size="11">Wearables</text>
+    <text x="375" y="96" fill="#94a3b8" font-family="sans-serif" font-size="11">Accessories</text>
+
+    <!-- Cart Pill -->
+    <rect x="475" y="80" width="110" height="26" rx="13" fill="url(#p3PinkGrad)"/>
+    <text x="495" y="97" fill="#ffffff" font-family="sans-serif" font-weight="bold" font-size="11">🛒 Cart (2)</text>
+
+    <!-- Product Showcase (3 Interactive Cards) -->
+    <!-- Item 1: ANC Headphones -->
+    <rect x="52" y="130" width="160" height="225" rx="10" fill="url(#p3CardDark)" stroke="rgba(255,255,255,0.08)"/>
+    <!-- Image Area -->
+    <rect x="62" y="140" width="140" height="105" rx="8" fill="#090a14"/>
+    <circle cx="132" cy="192" r="32" fill="none" stroke="#a855f7" stroke-width="4"/>
+    <rect x="100" y="178" width="10" height="28" rx="4" fill="#a855f7"/>
+    <rect x="154" y="178" width="10" height="28" rx="4" fill="#a855f7"/>
+    <text x="62" y="262" fill="#ffffff" font-family="sans-serif" font-weight="700" font-size="12">AeroPro Wireless</text>
+    <text x="62" y="278" fill="#94a3b8" font-family="sans-serif" font-size="10">Active Noise Cancel</text>
+    <text x="62" y="302" fill="#ec4899" font-family="sans-serif" font-weight="900" font-size="16">$179</text>
+    <rect x="62" y="315" width="140" height="26" rx="6" fill="#312e81"/>
+    <text x="102" y="332" fill="#c4b5fd" font-family="sans-serif" font-weight="bold" font-size="10">Add to Cart</text>
+
+    <!-- Item 2: Smartwatch (Featured Highlight) -->
+    <rect x="240" y="130" width="160" height="225" rx="10" fill="url(#p3CardDark)" stroke="#a855f7" stroke-width="1.5"/>
+    <rect x="250" y="140" width="140" height="105" rx="8" fill="#090a14"/>
+    <!-- Watch Illustration -->
+    <rect x="302" y="156" width="36" height="50" rx="10" fill="#38bdf8"/>
+    <rect x="308" y="164" width="24" height="34" rx="4" fill="#090a14"/>
+    <circle cx="320" cy="181" r="7" fill="none" stroke="#10b981" stroke-width="2"/>
+    
+    <!-- Featured Badge -->
+    <rect x="256" y="146" width="52" height="16" rx="8" fill="#a855f7"/>
+    <text x="264" y="157" fill="#ffffff" font-family="sans-serif" font-weight="bold" font-size="8">BESTSELLER</text>
+
+    <text x="250" y="262" fill="#ffffff" font-family="sans-serif" font-weight="700" font-size="12">Chronos Pulse 2</text>
+    <text x="250" y="278" fill="#94a3b8" font-family="sans-serif" font-size="10">OLED &bull; 7-Day Battery</text>
+    <text x="250" y="302" fill="#38bdf8" font-family="sans-serif" font-weight="900" font-size="16">$219</text>
+    <rect x="250" y="315" width="140" height="26" rx="6" fill="url(#p3PinkGrad)"/>
+    <text x="290" y="332" fill="#ffffff" font-family="sans-serif" font-weight="bold" font-size="10">Add to Cart</text>
+
+    <!-- Item 3: Mechanical Keyboard -->
+    <rect x="428" y="130" width="160" height="225" rx="10" fill="url(#p3CardDark)" stroke="rgba(255,255,255,0.08)"/>
+    <rect x="438" y="140" width="140" height="105" rx="8" fill="#090a14"/>
+    <!-- Keyboard illustration -->
+    <rect x="450" y="172" width="116" height="45" rx="6" fill="#1e1c31" stroke="#374151"/>
+    <rect x="456" y="178" width="18" height="12" rx="2" fill="#ec4899"/>
+    <rect x="478" y="178" width="18" height="12" rx="2" fill="#6366f1"/>
+    <rect x="500" y="178" width="18" height="12" rx="2" fill="#6366f1"/>
+    <rect x="522" y="178" width="18" height="12" rx="2" fill="#6366f1"/>
+    <text x="438" y="262" fill="#ffffff" font-family="sans-serif" font-weight="700" font-size="12">Vortex Mech 75</text>
+    <text x="438" y="278" fill="#94a3b8" font-family="sans-serif" font-size="10">RGB &bull; Hot-Swappable</text>
+    <text x="438" y="302" fill="#ec4899" font-family="sans-serif" font-weight="900" font-size="16">$129</text>
+    <rect x="438" y="315" width="140" height="26" rx="6" fill="#312e81"/>
+    <text x="478" y="332" fill="#c4b5fd" font-family="sans-serif" font-weight="bold" font-size="10">Add to Cart</text>
+  </g>
+</svg>

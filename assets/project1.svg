@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="p1CanvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="60%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#0369a1" />
+    </linearGradient>
+    <linearGradient id="p1CardGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <filter id="p1Drop" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- Background Base Canvas -->
+  <rect width="640" height="400" fill="url(#p1CanvasBg)"/>
+
+  <!-- Subtle ambient grid lines -->
+  <line x1="0" y1="100" x2="640" y2="100" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1"/>
+  <line x1="0" y1="200" x2="640" y2="200" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1"/>
+  <line x1="0" y1="300" x2="640" y2="300" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1"/>
+  <line x1="160" y1="0" x2="160" y2="400" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1"/>
+  <line x1="320" y1="0" x2="320" y2="400" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1"/>
+  <line x1="480" y1="0" x2="480" y2="400" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1"/>
+
+  <!-- Floating Main App Window Mockup -->
+  <g filter="url(#p1Drop)">
+    <rect x="35" y="25" width="570" height="350" rx="14" fill="#0d1322" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    
+    <!-- Window Titlebar -->
+    <rect x="35" y="25" width="570" height="42" rx="14" fill="#131c2e"/>
+    <rect x="35" y="55" width="570" height="12" fill="#131c2e"/>
+    <!-- Window Controls -->
+    <circle cx="62" cy="46" r="6" fill="#ef4444"/>
+    <circle cx="82" cy="46" r="6" fill="#f59e0b"/>
+    <circle cx="102" cy="46" r="6" fill="#10b981"/>
+    
+    <!-- Search / URL Bar -->
+    <rect x="145" y="34" width="280" height="24" rx="6" fill="#090d16" stroke="rgba(255,255,255,0.08)"/>
+    <text x="165" y="50" fill="#64748b" font-family="'Fira Code', monospace" font-size="11">taskflow.app/workspaces/dev</text>
+    <circle cx="410" cy="46" r="4" fill="#38bdf8" opacity="0.8"/>
+
+    <!-- User Mini Profile -->
+    <circle cx="570" cy="46" r="12" fill="url(#p1CardGlow)"/>
+    <text x="566" y="50" fill="#ffffff" font-family="sans-serif" font-weight="bold" font-size="11">A</text>
+
+    <!-- Sidebar Navigation -->
+    <rect x="35" y="67" width="120" height="308" fill="#0f172a" stroke-right="rgba(255,255,255,0.06)"/>
+    <rect x="48" y="86" width="94" height="28" rx="6" fill="rgba(56,189,248,0.15)" stroke="#38bdf8" stroke-width="1"/>
+    <circle cx="62" cy="100" r="4" fill="#38bdf8"/>
+    <text x="74" y="104" fill="#38bdf8" font-family="sans-serif" font-weight="bold" font-size="11">Sprint Board</text>
+
+    <text x="74" y="140" fill="#64748b" font-family="sans-serif" font-size="11">Roadmap</text>
+    <text x="74" y="172" fill="#64748b" font-family="sans-serif" font-size="11">Analytics</text>
+    <text x="74" y="204" fill="#64748b" font-family="sans-serif" font-size="11">Team (6)</text>
+    <text x="74" y="236" fill="#64748b" font-family="sans-serif" font-size="11">Settings</text>
+
+    <!-- Top Sub-Header & Stats in Dashboard -->
+    <text x="175" y="98" fill="#f8fafc" font-family="sans-serif" font-weight="800" font-size="16">Sprint 14: Core Engine</text>
+    
+    <!-- Mini Metric Badge 1 -->
+    <rect x="420" y="82" width="80" height="24" rx="12" fill="rgba(16,185,129,0.15)" stroke="#10b981" stroke-width="1"/>
+    <text x="432" y="98" fill="#34d399" font-family="sans-serif" font-weight="bold" font-size="10">84% DONE</text>
+
+    <!-- Mini Metric Badge 2 -->
+    <rect x="510" y="82" width="75" height="24" rx="12" fill="rgba(56,189,248,0.15)" stroke="#38bdf8" stroke-width="1"/>
+    <text x="522" y="98" fill="#38bdf8" font-family="sans-serif" font-weight="bold" font-size="10">+ NEW TASK</text>
+
+    <!-- Kanban Board Columns -->
+    <!-- Column 1: Backlog -->
+    <rect x="170" y="120" width="130" height="240" rx="8" fill="#131c2e" stroke="rgba(255,255,255,0.06)"/>
+    <rect x="180" y="132" width="8" height="8" rx="2" fill="#94a3b8"/>
+    <text x="195" y="140" fill="#94a3b8" font-family="sans-serif" font-weight="700" font-size="11">Backlog</text>
+    <circle cx="280" cy="136" r="8" fill="#1e293b"/>
+    <text x="277" y="140" fill="#94a3b8" font-family="sans-serif" font-size="9">4</text>
+
+    <rect x="178" y="154" width="114" height="60" rx="6" fill="#1e293b" stroke="rgba(255,255,255,0.06)"/>
+    <text x="188" y="172" fill="#f8fafc" font-family="sans-serif" font-weight="bold" font-size="10">Refactor Grid Layout</text>
+    <rect x="188" y="184" width="55" height="14" rx="3" fill="#334155"/>
+    <text x="194" y="194" fill="#94a3b8" font-family="'Fira Code', monospace" font-size="8">CSS3</text>
+
+    <rect x="178" y="222" width="114" height="60" rx="6" fill="#1e293b" stroke="rgba(255,255,255,0.06)"/>
+    <text x="188" y="240" fill="#f8fafc" font-family="sans-serif" font-weight="bold" font-size="10">Accessibility Audit</text>
+    <rect x="188" y="252" width="45" height="14" rx="3" fill="#334155"/>
+    <text x="194" y="262" fill="#94a3b8" font-family="'Fira Code', monospace" font-size="8">a11y</text>
+
+    <!-- Column 2: In Progress (Active Glow) -->
+    <rect x="315" y="120" width="130" height="240" rx="8" fill="#131c2e" stroke="rgba(56,189,248,0.3)"/>
+    <rect x="325" y="132" width="8" height="8" rx="2" fill="#38bdf8"/>
+    <text x="340" y="140" fill="#38bdf8" font-family="sans-serif" font-weight="700" font-size="11">In Progress</text>
+    <circle cx="425" cy="136" r="8" fill="#0284c7"/>
+    <text x="422" y="140" fill="#ffffff" font-family="sans-serif" font-size="9">2</text>
+
+    <!-- Card 1 In Progress with Gradient border -->
+    <rect x="323" y="154" width="114" height="74" rx="6" fill="#1a253c" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="333" y="172" fill="#ffffff" font-family="sans-serif" font-weight="bold" font-size="10">API Data Synchronization</text>
+    <text x="333" y="186" fill="#94a3b8" font-family="sans-serif" font-size="9">State &amp; Fetch handler</text>
+    <rect x="333" y="196" width="60" height="16" rx="4" fill="url(#badgeGrad)"/>
+    <text x="339" y="208" fill="#ffffff" font-family="'Fira Code', monospace" font-size="8">HIGH PRIORITY</text>
+
+    <rect x="323" y="236" width="114" height="64" rx="6" fill="#1e293b" stroke="rgba(255,255,255,0.06)"/>
+    <text x="333" y="254" fill="#f8fafc" font-family="sans-serif" font-weight="bold" font-size="10">Responsive Testing</text>
+    <rect x="333" y="266" width="55" height="14" rx="3" fill="#334155"/>
+    <text x="339" y="276" fill="#38bdf8" font-family="'Fira Code', monospace" font-size="8">Bootstrap</text>
+
+    <!-- Column 3: Completed / Done -->
+    <rect x="460" y="120" width="130" height="240" rx="8" fill="#131c2e" stroke="rgba(255,255,255,0.06)"/>
+    <rect x="470" y="132" width="8" height="8" rx="2" fill="#10b981"/>
+    <text x="485" y="140" fill="#10b981" font-family="sans-serif" font-weight="700" font-size="11">Completed</text>
+    <circle cx="570" cy="136" r="8" fill="#065f46"/>
+    <text x="567" y="140" fill="#34d399" font-family="sans-serif" font-size="9">7</text>
+
+    <rect x="468" y="154" width="114" height="60" rx="6" fill="#1e293b" stroke="rgba(255,255,255,0.06)"/>
+    <text x="478" y="172" fill="#94a3b8" font-family="sans-serif" font-weight="bold" font-size="10" text-decoration="line-through">Design System Token</text>
+    <rect x="478" y="184" width="40" height="14" rx="3" fill="#064e3b"/>
+    <text x="484" y="194" fill="#34d399" font-family="'Fira Code', monospace" font-size="8">PASSED</text>
+  </g>
+</svg>
